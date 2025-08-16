@@ -1,0 +1,92 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #8871c2, #3366be);
+    color: white;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+.head{
+    padding: 10px;
+    background-color: rgb(205, 138, 223);
+    font-size: 40px;
+    color: blue;
+    font-weight: bold;
+}
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    background: rgb(205, 138, 223);
+}
+nav ul li {
+    margin: 0 20px;
+}
+nav ul li a {
+    color: blue;
+    text-decoration: none;
+    font-size: 18px;
+    transition: color 0.3s;
+}
+nav ul li a:hover {
+    color: #ff2f00;
+}
+.section-container{
+    padding: 40px 20px;
+}
+.section-container p{
+    padding: 5px;
+    font-size: 20px;
+}
+.section-container h2{
+    font-size: 30px;
+}
+.artist-grid, .playlist-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.artist-card {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.artist-card:hover, .playlist:hover {
+    transform: scale(1.1);
+    box-shadow: 0px 0px 15px rgba(255, 255, 255, 0.5);
+}
+.song-list {
+    text-align: left;
+    margin-top: 10px;
+    padding: 10px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 5px;
+}
+.preferences-container {
+    margin-top: 20px;
+}
+select {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    font-size: 16px;
+}
+.song-list p{
+    display: inline-block;
+}
+.song-list a:hover{
+    color: #ff2f00;
+}
+.playlist{
+    background: rgba(255, 255, 255, 0.2);
+    padding: 20px;
+    border-radius: 10px;
+    width: 250px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
